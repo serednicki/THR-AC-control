@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.3",
-    "notas": "Ícone da THR no navegador e atualização sem erro no Safari.",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.3.json",
-    "tamanho": 477951,
-    "sha256": "5ddadf244f1089e14ac7725ff8a8de1804e2268ea8c407f06bee5460961993a1",
-    "assinatura": "MEYCIQCd//kl2fsbOwQkxpW1+n9qaO7VtUOuyAmy5BFEF0B/XwIhAKjzuW2riZB8cLFcxLxa8kVCJjt6Pr0WxrdS2uSyCcaY"
+    "versao": "3.0.4",
+    "notas": "Memória do hub no Status, faixa e aviso no Telegram quando fica baixa; corrige Bluetooth e Remover do sensor extra ('Slave desconhecido').",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.4.json",
+    "tamanho": 489185,
+    "sha256": "a51f0c23a365446a406d9e189e0c3160d4a7e41d4c88f7118f7717135d56eb3d",
+    "assinatura": "MEUCIHWoPiGT9zb/44hpI8kWpVzX6INQ5XTkv4CUOykMmCFUAiEAqxhUv26cUG/dr8BrdXdDJ7LjyxybmbC55aDucxXjtYw="
   }
 }

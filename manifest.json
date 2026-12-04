@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.6",
-    "notas": "Cores do THR Control Casa, modo claro/escuro na página Controle e item Avisos no menu.",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.6.json",
-    "tamanho": 498752,
-    "sha256": "74b0814e7eea648bd008375e56800c6f648fb16d91598282e9ebab5f8090adb3",
-    "assinatura": "MEQCIBxqi5KQ/sUz/86KB2XqRQ08pt5XauAcYqfoRbEFVsfnAiBtmpmp6u8kmshgewzlIOUDi75porgXUzYzcFe1v6ybFQ=="
+    "versao": "3.0.7",
+    "notas": "Página Avisos no painel, igual às outras páginas",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.7.json",
+    "tamanho": 525144,
+    "sha256": "9a785cb747541829bcd0cd8d7063319264e1127d9d7b9a0540ec9b21d17921ce",
+    "assinatura": "MEUCIDwIhuXIm+I8BlUys9fXUwvUAxyqWk9eBLIE3xA5j2CsAiEAzX/jL1qNh0v1kdMmJ4XrhT6XpXk8SCTEsPZkKW/DRfU="
   }
 }

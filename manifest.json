@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.4",
-    "notas": "Memória do hub no Status, faixa e aviso no Telegram quando fica baixa; corrige Bluetooth e Remover do sensor extra ('Slave desconhecido').",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.4.json",
-    "tamanho": 489185,
-    "sha256": "a51f0c23a365446a406d9e189e0c3160d4a7e41d4c88f7118f7717135d56eb3d",
-    "assinatura": "MEUCIHWoPiGT9zb/44hpI8kWpVzX6INQ5XTkv4CUOykMmCFUAiEAqxhUv26cUG/dr8BrdXdDJ7LjyxybmbC55aDucxXjtYw="
+    "versao": "3.0.5",
+    "notas": "Sino de avisos no celular: o painel vira app da tela de início e recebe notificações da central THR.",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.5.json",
+    "tamanho": 489500,
+    "sha256": "4c118d33785903807f60fac7be94554e59147fbbfdb9a317f0f4c86dd1a02239",
+    "assinatura": "MEUCIQDaBJfV6FaGnivoUMtLA+rEbxqXBR0ZRktv9xXu1nP8PgIgDjkswosYEV0al4x2GDXbQe/yR9fc3vOiWjc0ohQ+gu8="
   }
 }

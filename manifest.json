@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.8",
-    "notas": "Aviso de memória do hub conta a reserva (swap): amarelo quando apertada, vermelho quando crítica",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.8.json",
-    "tamanho": 529597,
-    "sha256": "35566a4327db6fb7555eac2aa3e88e7a6b206180b301ee8383a955406e0a3375",
-    "assinatura": "MEUCIGxq5j/v0pPbdVsrL4n6/hf4GJ5Ui+5i4M9ijf8jleXkAiEA5w7/lWAtNnCdYsqoj8TsR+n7cBO8BWCRJO1bxtuXimc="
+    "versao": "3.0.9",
+    "notas": "Rede Zigbee pelo painel: modo técnico (senha do editor do Node-RED), andamento do pareamento, Parar, Renomear e Remover da rede (com Remover à força).",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.9.json",
+    "tamanho": 556541,
+    "sha256": "61f317373c4352c2d3a757805d897e36d60808f947813c2b3cb4524beeb6aa97",
+    "assinatura": "MEUCIArcU2aYu1gvwF+n1NPoslAODTv8ndDfZae2vsJlzs2CAiEA63/WJOfjNe3EtmssYuBlprDWK57B6Rv2lyNuNaXBbpw="
   }
 }

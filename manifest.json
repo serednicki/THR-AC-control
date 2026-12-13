@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.9",
-    "notas": "Rede Zigbee pelo painel: modo técnico (senha do editor do Node-RED), andamento do pareamento, Parar, Renomear e Remover da rede (com Remover à força).",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.9.json",
-    "tamanho": 556541,
-    "sha256": "61f317373c4352c2d3a757805d897e36d60808f947813c2b3cb4524beeb6aa97",
-    "assinatura": "MEUCIArcU2aYu1gvwF+n1NPoslAODTv8ndDfZae2vsJlzs2CAiEA63/WJOfjNe3EtmssYuBlprDWK57B6Rv2lyNuNaXBbpw="
+    "versao": "3.0.10",
+    "notas": "Cartão Sua conta em Acesso e rede: ativar o Face ID e abrir a conta THR (pelo endereço da THR).",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.10.json",
+    "tamanho": 558114,
+    "sha256": "79dfb1a0e335d448091b9ea5d32054c44e413f8988a09d6f4d1dfac5c14a006e",
+    "assinatura": "MEQCIGj3IiEvC17Emam6n6cbSkLV/216JyYjmchsmJWiAP+CAiBx7Hu/84KpReHk3XYhjWmwysaoGfXMx/TM6FfNgPtlLA=="
   }
 }

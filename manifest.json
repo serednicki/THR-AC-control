@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.11",
-    "notas": "Página Segurança mostra os últimos eventos mesmo depois de um reinício do hub.",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.11.json",
-    "tamanho": 560355,
-    "sha256": "e3792f0007203a4282921121d390db7d8f7e19a4ed284ee3a3a25ff41f3879e2",
-    "assinatura": "MEQCIG966KeYVRHACx59BQ8d7NVP2wSpALsAXrFI/GVyj+/XAiBz9bm/QKKzA4ctvucnbUOHn/fOsVEI2nPoVw+wc82uNQ=="
+    "versao": "3.0.12",
+    "notas": "Botão do Matterbridge usa o IP local do hub quando o painel é aberto pelo domínio; hub novo começa sem vínculos Zigbee.",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.12.json",
+    "tamanho": 559842,
+    "sha256": "bafccd5014971e53c7583824e0c32d2e8fc6cc533031bb934e9bc70e469bbe7f",
+    "assinatura": "MEYCIQDf2HG5PZ68s3p9geJiDg5HRviuvQPGwIqd6Wt35ppneQIhAI2L6u8A3GFCe4iLmGKomXlES9IRwUSYYADTYlG1LR5N"
   }
 }

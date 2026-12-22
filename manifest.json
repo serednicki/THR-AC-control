@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.16",
-    "notas": "Cartão Motor do hub na aba Firmware: mostra a versão do motor e atualiza pelo servidor THR (só técnico; precisa do motor 1.2.0).",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.16.json",
-    "tamanho": 587461,
-    "sha256": "71cb336102063f30d3c76befd5312424ffe8bd1e7d6a66db3a4852458a01a916",
-    "assinatura": "MEQCIB8CoOApxeYauP2/Jcxj+gIv79EBXGmaTAHcmeA8aueWAiAm2R7MfDX+c67hW4hc/TIV9hs3cd2F1jrxfeXMVXHrxw=="
+    "versao": "3.0.17",
+    "notas": "Acesso remoto (THR): hub com túnel wg0 montado à mão pode ser adotado com um código da THR (aparece no app e recebe atualizações; o wg0 não muda). Precisa do motor 1.2.2.",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.17.json",
+    "tamanho": 589576,
+    "sha256": "24115d6b5bf7146248cdde9354fcfea2b433d7449c721d1d798ca5a12a4bc74e",
+    "assinatura": "MEUCIBPGNjPNz/DbYiOmyPfAEpyLtfSy4rUe9fPRNFFFkGfdAiEAspKNor3r7LyOCv7WIeM0xtcTzoSCFWnQ14IBQZnvfuc="
   }
 }

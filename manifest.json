@@ -14,11 +14,11 @@
     "assinatura": "MEYCIQC6Fk67KqfvS/+fCPhW4CM1EYbiFK/PAmbwSXj+iacyCgIhAM98E488T3sfkZCIf3aQaV8cEQHmGw10bAHDdObW5Y8x"
   },
   "painelHub": {
-    "versao": "3.0.14",
-    "notas": "Automações: Presença com a espera sem ninguém e a escolha entre desligar o ar ou usar a temperatura econômica.",
-    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.14.json",
-    "tamanho": 570892,
-    "sha256": "e2c17fb8e76b200e8d0933000283ee85d9c5219df7f6b820d46321d768faa5e1",
-    "assinatura": "MEQCIBxJ10CSokl5h1d4mbEzksOxdbBIdaaoPq2y193GOKGVAiBVydrPA01MZe+nGcy4B/HDlQAD6RQaofTdqXSiWmKrVA=="
+    "versao": "3.0.15",
+    "notas": "Acesso remoto (THR): cartão em Configurações → Acesso e rede para ativar o hub com o código da THR (precisa do motor 1.1.0; nos outros hubs o cartão fica escondido).",
+    "url": "https://raw.githubusercontent.com/serednicki/THR-AC-control/main/hub/painel-hub-v3.0.15.json",
+    "tamanho": 580622,
+    "sha256": "a6c33fce64cc11aad7a39df9612a7760258e5f35ea73913d8899628aa450e725",
+    "assinatura": "MEUCIQDcoT6EWN1MLp8iltHBGasrX/6NtiIGc7yHBEzGPjg0cwIgErILsl6xmpkj+byyo5u6U7rARc+EMCfIBwCCKss4CR4="
   }
 }
